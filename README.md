@@ -90,7 +90,7 @@ jupyter lab
 
 - **Weather:** put the three weather CSV files next to the notebook, or run the commented `fetch_weather` lines in section 2 (needs internet).
 - **Prices:** `download_da_prices.py` needs an ENTSO-E API token, either in the `ENTSOE_API_KEY` environment variable or in a text file (see the top of the script).
-- **Turbine power curve:** the V136-4.2 curve (`v136_4200_power_curve.csv`) comes from a Vestas document marked as restricted, so it is not in this repository. You need your own copy with the columns `wind_speed` (m/s) and `power_kw`.
+- **Turbine power curve:** the V136-4.2 curve (`v136_4200_power_curve.csv`). You need your own copy with the columns `wind_speed` (m/s) and `power_kw`.
 - Run all cells from the top. Section 3 defines the helper functions that the later sections use.
 
 ## Limits
